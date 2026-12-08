@@ -2,9 +2,9 @@
 
 Entry for the make.fun bounty **Funniest CAPTCHA One-Liner**.
 
-![Bounty](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)
-![Rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/adithyafarhan182-bot/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)
-![Reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/adithyafarhan182-bot/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/adithyafarhan182-bot/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/adithyafarhan182-bot/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 
 - Bounty: https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15
 - Referral: https://make.fun/r/mgwpv082
